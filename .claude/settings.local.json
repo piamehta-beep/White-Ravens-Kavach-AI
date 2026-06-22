@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import ast,glob; [ast.parse\\(open\\(f\\).read\\(\\)\\) for f in glob.glob\\(''**/*.py'', recursive=True\\)]; print\\(''All Python files parse OK''\\)\")",
+      "Bash(curl -s http://127.0.0.1:8000/health)",
+      "Bash(lsof -nP -iTCP -sTCP:LISTEN)",
+      "Bash(curl -s -m 3 http://127.0.0.1:8000/health)",
+      "Bash(curl -s -m 3 \"http://[::1]:8000/health\")",
+      "Bash(echo \"  -> IPv6 ::1:8000 FAILED \\(this is why the browser shows offline\\)\")",
+      "Bash(curl -s -X POST http://127.0.0.1:8000/api/citizen/shield -H \"Content-Type: application/json\" -d '{\"\"message\"\":\"\"CBI officer called saying my Aadhaar is linked to money laundering and I must transfer 2 lakh rupees or face digital arrest\"\",\"\"language\"\":\"\"hi\"\"}')",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3 -c \":*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
